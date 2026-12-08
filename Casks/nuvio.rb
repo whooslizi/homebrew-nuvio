@@ -1,15 +1,15 @@
 cask "nuvio" do
-  version "0.1.41-alpha"
+  version "0.1.42-alpha"
 
   on_arm do
-    sha256 "df500cfef1e22311ac2e4550c1ced3d46d85c3b2e8744f3deed5e79fec7cdb11"
+    sha256 "f8fc3e684bcc2c2fb03228b21bf7970143a50f80c9fd1df5ea90264b1508e85f"
 
-    url "https://github.com/NuvioMedia/NuvioDesktop/releases/download/#{version}/Nuvio-macOS-arm64-0.1.41-alpha.dmg"
+    url "https://github.com/NuvioMedia/NuvioDesktop/releases/download/#{version}/Nuvio-macOS-arm64-0.1.42-alpha.dmg"
   end
   on_intel do
-    sha256 "cc1c7c6a18654897046c25b7d5fcccd3528a7f8c90c4d6fc5044a3d4bb74e14b"
+    sha256 "ee8e51fea11b9dd6d6f1ce51577452530817bfa84af28aadba6678bbecce778d"
 
-    url "https://github.com/NuvioMedia/NuvioDesktop/releases/download/#{version}/Nuvio-macOS-x86_64-0.1.41-alpha.dmg"
+    url "https://github.com/NuvioMedia/NuvioDesktop/releases/download/#{version}/Nuvio-macOS-x86_64-0.1.42-alpha.dmg"
   end
 
   name "Nuvio"
